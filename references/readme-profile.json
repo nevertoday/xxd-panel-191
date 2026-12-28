@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 191｜Soft-edged Rectangular Pastel Field: turns a photo into a small, roughly rectangular patch of colour with naturally frayed, rubbed-out edges that floats in wide whitespace like a little window or memory slice. Inside, continuous horizontal bands of dry pastel blend, overlap and rub into one another to form a landscape colour field, with paper grain and bare paper as surface texture, and a few naive, simplified forms placed on top; the subject may touch or slightly break the patch's edge. Cool grey-blue, misty blue, pale violet and grey-green lead, with small warm notes of pink-brown, brick red or apricot, and a few light literary words sit outside the patch. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-191 or asks for soft-edged chalk-pastel colour fields, banded pastel landscapes or poetic small vignettes from a photo.",
-  "short_description": "毛边矩形粉彩色域：把照片画进一块毛边小矩形色域，横向粉彩色层擦染，悬浮在大片留白里",
+  "short_description": "毛边小方画·色粉干擦叠色·海边手信：把照片画进一块毛边小矩形色域，横向粉彩色层擦染，悬浮在大片留白里",
   "zh-CN": {
-    "name": "毛边矩形粉彩色域",
+    "name": "毛边小方画·色粉干擦叠色·海边手信",
+    "old_name": "毛边矩形粉彩色域",
+    "open": "色粉蹭过粗纹纸，沙沙地响。画面不铺满，只擦出一块带毛边的方画，外头再排上几行细英文。",
+    "points": [
+      {
+        "title": "偏要歪着排的字",
+        "text": "蓝紫花墙边女孩和猫那张，底下的小字排得平平整整，偏偏「Some kind of happiness」这三行斜着往上扬。就这么一处歪掉，把规整的版面扯松了，看着也就不再死板。",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "连暗墙都擦成灰蓝",
+        "text": "趴在椅背上看窗外的女孩那张，屋里的暗墙擦成了灰蓝，连深毛衣底下都透着白纸的颗粒。材质这么一换，它就像刚画完的粗纹棉纸卡，拿指腹一蹭准粘一手粉。",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "新手常会写成「蜡笔画配相框」，画出来多半是硬边框和碎笔触。你换成写「色粉干擦叠色」，先铺出一块毛边矩形色域，让四边带着纸纹颗粒散进白底里，再把景物揉进色域里就行。",
+    "trick_prompt": "米白粗纹纸底，色粉干擦叠色铺出毛边矩形色域，四边带颗粒与露底自然散开；灰蓝冷调配暖色点缀，外排细字短句。",
+    "when": "带着大块天空、海面或者窗光的日常照：海边侧脸、花墙石阶，或者窗边午后。",
     "tagline": "把照片画进一块边缘毛化的小矩形粉彩色域，让它悬浮在大片留白里。",
     "look": "画面中心是一块小小的、边缘自然毛化的近矩形色块，像擦出来的一小幅画，悬浮在大片留白中。色块里先铺一层层连续的横向色带，再在上面安放朴拙简化的景物；色带彼此渗入、擦染，带粉质颗粒、纸纹和露底，主体可以贴边或稍稍探出色块。颜色以灰蓝、雾蓝、淡紫、灰绿为主，用粉棕、砖红、暖杏点一点暖色。文字只放在色块外的留白里，用轻细的人文感字体。",
     "traits": ["毛边色域", "横向色层", "粉彩擦染", "冷主暖辅", "小窗留白"],
