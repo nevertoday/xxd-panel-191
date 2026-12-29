@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 191｜Soft-edged Rectangular Pastel Field
+# XXD Panel 191｜Soft-Edged Square · Layered Dry Pastel · Seaside Keepsake
 
 **Paints a photo into a small frayed-edged rectangle of pastel colour floating in wide whitespace.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Pastel skims over rough paper with a soft, sandy rasp. The picture leaves most of the page bare: a fuzzy-edged square of colour, with a few lines of fine English set outside it.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-09.png" alt="Words with a little tilt"><br><strong>Words with a little tilt</strong><br>In the one with the girl and cat beside the blue-purple flower wall, the small text below sits in neat, straight lines. But “Some kind of happiness” leans upwards across three lines. That one tilt loosens the tidy layout and keeps it from feeling stiff.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="Even the dark wall turns blue-grey"><br><strong>Even the dark wall turns blue-grey</strong><br>In the one with the girl leaning on a chair back and looking out of the window, the dark wall indoors is rubbed into blue-grey, and even the deep jumper lets the white paper grain show through. That change in texture makes it feel like a freshly finished card of rough cotton paper; rub it with your fingertip and you'd get pastel all over your hand.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Beginners often write “crayon drawing with a frame”, which tends to give them a hard-edged border and broken-up strokes. Try “dry pastel layering” instead: lay down a fuzzy-edged rectangular patch of colour first, let its grainy edges fade naturally into the white ground, then work the scene into the coloured area.
+
+Copy this line:
+
+> Warm ivory rough-grain paper, dry pastel layering forming a fuzzy-edged rectangular patch of colour; grainy edges naturally fading into the white ground, with paper showing through. Cool blue-grey tones with warm accents; short lines of fine text set outside the patch.
+
+**When to use it:** Everyday photos with a broad stretch of sky, sea, or window light: a seaside profile, flower wall and stone steps, or an afternoon by the window.
+
+**Formerly:** Soft-edged Rectangular Pastel Field<br>**Keywords:** Frayed colour field · Horizontal bands · Rubbed pastel · Cool with warm accent · Window in whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 191 prompt.
 
-- **What it looks like:** At the centre is a small, roughly rectangular patch of colour with naturally frayed edges, like a little picture rubbed onto the paper, floating in wide whitespace. Inside, continuous horizontal bands of colour are laid down first and simple, naive forms are placed on top; the bands bleed and rub into each other, with chalky grain, paper texture and bare paper showing, and the subject can touch the edge or poke slightly out of the patch. Grey-blue, misty blue, pale violet and grey-green lead, with a little warmth from pink-brown, brick red or apricot. Text sits only in the whitespace outside the patch, in a light, literary typeface.
-- **Keywords:** Frayed colour field · Horizontal bands · Rubbed pastel · Cool with warm accent · Window in whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

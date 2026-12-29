@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 191｜Soft-edged Rectangular Pastel Field: turns a photo into a small, roughly rectangular patch of colour with naturally frayed, rubbed-out edges that floats in wide whitespace like a little window or memory slice. Inside, continuous horizontal bands of dry pastel blend, overlap and rub into one another to form a landscape colour field, with paper grain and bare paper as surface texture, and a few naive, simplified forms placed on top; the subject may touch or slightly break the patch's edge. Cool grey-blue, misty blue, pale violet and grey-green lead, with small warm notes of pink-brown, brick red or apricot, and a few light literary words sit outside the patch. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-191 or asks for soft-edged chalk-pastel colour fields, banded pastel landscapes or poetic small vignettes from a photo.",
+  "skill_description": "XXD Panel 191｜Soft-Edged Square · Layered Dry Pastel · Seaside Keepsake: turns a photo into a small, roughly rectangular patch of colour with naturally frayed, rubbed-out edges that floats in wide whitespace like a little window or memory slice. Inside, continuous horizontal bands of dry pastel blend, overlap and rub into one another to form a landscape colour field, with paper grain and bare paper as surface texture, and a few naive, simplified forms placed on top; the subject may touch or slightly break the patch's edge. Cool grey-blue, misty blue, pale violet and grey-green lead, with small warm notes of pink-brown, brick red or apricot, and a few light literary words sit outside the patch. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-191 or asks for soft-edged chalk-pastel colour fields, banded pastel landscapes or poetic small vignettes from a photo.",
   "short_description": "毛边小方画·色粉干擦叠色·海边手信：把照片画进一块毛边小矩形色域，横向粉彩色层擦染，悬浮在大片留白里",
   "zh-CN": {
     "name": "毛边小方画·色粉干擦叠色·海边手信",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Soft-edged Rectangular Pastel Field",
+    "name": "Soft-Edged Square · Layered Dry Pastel · Seaside Keepsake",
+    "old_name": "Soft-edged Rectangular Pastel Field",
+    "open": "Pastel skims over rough paper with a soft, sandy rasp. The picture leaves most of the page bare: a fuzzy-edged square of colour, with a few lines of fine English set outside it.",
+    "points": [
+      {
+        "title": "Words with a little tilt",
+        "text": "In the one with the girl and cat beside the blue-purple flower wall, the small text below sits in neat, straight lines. But “Some kind of happiness” leans upwards across three lines. That one tilt loosens the tidy layout and keeps it from feeling stiff.",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "Even the dark wall turns blue-grey",
+        "text": "In the one with the girl leaning on a chair back and looking out of the window, the dark wall indoors is rubbed into blue-grey, and even the deep jumper lets the white paper grain show through. That change in texture makes it feel like a freshly finished card of rough cotton paper; rub it with your fingertip and you'd get pastel all over your hand.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "Beginners often write “crayon drawing with a frame”, which tends to give them a hard-edged border and broken-up strokes. Try “dry pastel layering” instead: lay down a fuzzy-edged rectangular patch of colour first, let its grainy edges fade naturally into the white ground, then work the scene into the coloured area.",
+    "trick_prompt": "Warm ivory rough-grain paper, dry pastel layering forming a fuzzy-edged rectangular patch of colour; grainy edges naturally fading into the white ground, with paper showing through. Cool blue-grey tones with warm accents; short lines of fine text set outside the patch.",
+    "when": "Everyday photos with a broad stretch of sky, sea, or window light: a seaside profile, flower wall and stone steps, or an afternoon by the window.",
     "tagline": "Paints a photo into a small frayed-edged rectangle of pastel colour floating in wide whitespace.",
     "look": "At the centre is a small, roughly rectangular patch of colour with naturally frayed edges, like a little picture rubbed onto the paper, floating in wide whitespace. Inside, continuous horizontal bands of colour are laid down first and simple, naive forms are placed on top; the bands bleed and rub into each other, with chalky grain, paper texture and bare paper showing, and the subject can touch the edge or poke slightly out of the patch. Grey-blue, misty blue, pale violet and grey-green lead, with a little warmth from pink-brown, brick red or apricot. Text sits only in the whitespace outside the patch, in a light, literary typeface.",
     "traits": ["Frayed colour field", "Horizontal bands", "Rubbed pastel", "Cool with warm accent", "Window in whitespace"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "毛羽立つ矩形パステル色面",
-    "tagline": "写真を縁の毛羽立った小さな矩形のパステル色面に描き、広い余白に浮かべます。",
+    "name": "毛羽立つ四角絵・パステルのかすれ塗り・海辺のおみやげ",
+    "old_name": "毛羽立つ矩形パステル色面",
+    "open": "パステルをざらりとした紙にこすると、さらさら音がしそうです。画面いっぱいには塗らず、毛羽立った四角い色面をひとつつくり、その外に細い英文を数行添えます。",
+    "points": [
+      {
+        "title": "わざと傾けた文字",
+        "text": "青紫の花に覆われた壁のそばにいる人と猫の絵では、下の小さな文字がきちんと並ぶ一方、「Some kind of happiness」の3行だけが斜め上へ弾んでいます。ここだけ傾けることで整ったレイアウトがゆるみ、堅苦しさが消えます。",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "暗い壁まで灰青色に",
+        "text": "椅子の背に腕をのせて窓の外を見る人の絵では、室内の暗い壁が灰青色に擦られ、濃いセーターの下にも白い紙の目が透けています。この質感にすると、描きたての粗目のコットン紙のカードのようで、指先でこすれば粉がつきそうです。",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "初心者は「クレヨン画に額縁」と書きがちで、できあがりはたいてい輪郭のはっきりした枠と、細切れの筆跡になります。代わりに「パステルのかすれ塗りを重ねる」と書き、まず毛羽立った長方形の色面をつくります。四辺は紙の粒を残しながら白地へ自然に散らし、その色面の中に景色をなじませれば大丈夫です。",
+    "trick_prompt": "生成り色のざらりとした紙の地、パステルのかすれ塗りを重ねて毛羽立った長方形の色面をつくり、四辺は粒子と紙の見える部分を残して自然に散らす。灰青色の寒色に暖色のアクセント、外側に細い文字の短いフレーズ。",
+    "when": "空や海、窓からの光が大きく写った日常の写真に。海辺の横顔、花壁と石段、窓辺の午後など。",
+    "tagline": "写真を、縁が毛羽立った小さな長方形のパステル色面に描き、広い余白に浮かべます。",
     "look": "画面の中心には、縁が自然に毛羽立った小さなほぼ長方形の色面があり、紙にこすりつけた小さな絵のように広い余白に浮かんでいます。色面の中にはまず横向きの色帯を連続して敷き、その上に素朴に簡略化した景物を置きます。色帯どうしはにじみ合い、こすれ合い、粉っぽい粒子、紙目、紙の地が見えます。主役は色面の縁に触れたり、少しはみ出したりしてもかまいません。色は灰青、霧のような青、淡い紫、灰緑が中心で、ピンクがかった茶、レンガ色、杏色で暖かさを少し添えます。文字は色面の外の余白にだけ、軽やかで人文的な書体で置きます。",
-    "traits": ["毛羽立つ色面", "横の色帯", "こすったパステル", "寒色に暖色の差し色", "余白の中の小窓"],
+    "traits": ["毛羽立った色面", "横長の色の層", "パステルのかすれ塗り", "寒色を主役に暖色を添えて", "小さな窓のような余白"],
     "good": [
       "横の層がある風景：水平線、畑、湖面、遠くの山、雪原",
       "空、水、地面がはっきり分かれた場面：夕暮れの海辺、草原の小道、川岸",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "부드러운 사각 파스텔 색면",
-    "tagline": "사진을 가장자리가 보풀처럼 풀린 작은 사각 파스텔 색면에 그려 넓은 여백에 띄웁니다.",
+    "name": "보송한 사각화 · 파스텔 드라이 터치 겹침 · 바닷가 기념품",
+    "old_name": "부드러운 사각 파스텔 색면",
+    "open": "파스텔이 결이 거친 종이를 스치며 사각사각 소리를 내요. 화면을 가득 채우지 않고 가장자리가 종이 결처럼 흩어진 사각 색면 하나만 문질러 내고, 바깥에는 가는 영문 몇 줄을 놓아요.",
+    "points": [
+      {
+        "title": "비스듬히 올라가는 글자",
+        "text": "청보랏빛 꽃담 옆의 사람과 고양이가 있는 그림을 보면, 아래쪽의 작은 글씨는 가지런히 놓여 있어요. 그런데 'Some kind of happiness' 세 줄만 비스듬히 위로 올라가요. 딱 한 군데 기울어진 덕분에 가지런한 구성이 느슨해지고, 딱딱한 인상도 풀려요.",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "어두운 벽도 회청색으로",
+        "text": "의자 등받이에 기대 창밖을 보는 사람이 있는 그림에서는 방 안의 어두운 벽을 회청색으로 문질러 표현했어요. 짙은 스웨터 아래에도 흰 종이 결이 비쳐요. 재료 느낌을 이렇게 바꾸니 막 그린 거친 결의 코튼지 카드 같아요. 손가락 끝으로 문지르면 가루가 잔뜩 묻어날 듯해요.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "초보자는 흔히 '크레용 그림에 액자'라고 적는데, 그러면 대개 테두리가 딱딱하고 붓질이 잘게 흩어진 그림이 나와요. 대신 '파스텔 드라이 터치 겹침'이라고 적어 보세요. 가장자리가 보송한 직사각형 색면을 먼저 깔고, 네 변의 종이 결 입자가 흰 바탕으로 자연스럽게 퍼지게 해요. 그 색면 안에 풍경을 녹여 넣으면 돼요.",
+    "trick_prompt": "미색의 거친 결 종이 바탕, 파스텔 드라이 터치 겹침으로 가장자리가 보송한 직사각형 색면을 깔고, 네 변에서 종이 결과 드러난 종이 바탕이 자연스럽게 퍼짐; 회청색의 차가운 색조에 따뜻한 색 포인트, 바깥에 가는 글씨로 짧은 문구.",
+    "when": "넓은 하늘이나 바다, 창가 빛이 들어간 일상 사진에 잘 어울려요. 바닷가의 옆얼굴, 꽃담과 돌계단, 창가의 오후 같은 장면이요.",
+    "tagline": "사진을 가장자리가 보송한 작은 직사각형 파스텔 색면에 그려 넓은 여백 속에 띄워요.",
     "look": "화면 가운데에는 가장자리가 자연스럽게 풀린 작은 직사각형에 가까운 색면이 있어, 종이에 문질러 낸 작은 그림처럼 넓은 여백에 떠 있습니다. 색면 안에는 먼저 이어지는 가로 색띠를 깔고 그 위에 소박하게 단순화한 풍경을 놓습니다. 색띠는 서로 번지고 문질러지며 분필 같은 입자, 종이 결, 드러난 종이가 보이고, 주인공은 색면 가장자리에 닿거나 살짝 삐져나와도 됩니다. 색은 회청색, 안개 파랑, 연보라, 회녹색이 중심이고 분홍빛 갈색, 벽돌색, 살구색으로 따뜻함을 조금 더합니다. 글자는 색면 바깥 여백에만, 가볍고 인문적인 글꼴로 둡니다.",
-    "traits": ["풀린 가장자리 색면", "가로 색띠", "문지른 파스텔", "차가운 색과 따뜻한 포인트", "여백 속 작은 창"],
+    "traits": ["보송한 가장자리 색면", "가로 색층", "파스텔 드라이 터치", "차가운 색조와 따뜻한 포인트", "여백 속 작은 창"],
     "good": [
       "가로 층이 있는 풍경: 수평선, 들판, 호수, 먼 산, 설원",
       "하늘, 물, 땅이 분명히 나뉘는 장면: 해 질 녘 바닷가, 초원 오솔길, 강가",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "مساحة باستيل مستطيلة بحواف ناعمة",
-    "tagline": "يرسم الصورة داخل مستطيل صغير من ألوان الباستيل بحواف متآكلة، يطفو وسط فراغ واسع.",
+    "name": "مربّع مهدّب الحواف · فرك جاف متراكب بالباستيل · تذكار من البحر",
+    "old_name": "مساحة باستيل مستطيلة بحواف ناعمة",
+    "open": "يحتكّ الباستيل بالورق الخشن، فيصدر حفيفاً خفيفاً. لا تُملأ الصفحة كلها؛ تُرسم لوحة مربعة ذات حواف مهدّبة، وتُرتّب خارجها بضعة أسطر إنجليزية دقيقة.",
+    "points": [
+      {
+        "title": "سطر مائل عن قصد",
+        "text": "في مشهد الفتاة والقط بجوار جدار الأزهار الأزرق البنفسجي، يصطف النص الصغير أسفل الصورة بانتظام، لكن عبارة «Some kind of happiness» تميل أسطرها الثلاثة صعوداً. هذا الميل وحده يخفف صرامة تنسيق الصفحة ويكسر جموده.",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "حتى الجدار الداكن صار رمادياً مزرقاً",
+        "text": "في مشهد الفتاة التي تستند إلى ظهر الكرسي وتنظر من النافذة، مُسح الجدار الداكن في الغرفة بدرجات رمادية مزرقة، وتظهر حبيبات الورق الأبيض حتى من خلال السترة الصوفية الداكنة. بهذا التحول في الملمس، تبدو الصورة كأنها بطاقة من ورق قطني خشن أُنجز رسمها للتو؛ حتى إن لمسة واحدة تكاد تترك المسحوق على طرف الإصبع.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "كثيراً ما يكتب المبتدئون «رسم بالألوان الشمعية مع إطار»، فتخرج الصورة بإطار حاد ولمسات لونية متفرقة. اكتب بدلاً من ذلك «فرك جاف متراكب بالباستيل»: ابدأ بمساحة لونية مستطيلة مهدّبة الحواف، ودع الجوانب تتلاشى طبيعياً في الخلفية البيضاء مع حبيبات الورق، ثم ادمج المشهد داخلها.",
+    "trick_prompt": "خلفية من ورق خشن بلون عاجي، فرك جاف متراكب بالباستيل يُنشئ مساحة لونية مستطيلة ذات حواف مهدّبة؛ حبيبات عند الجوانب مع ظهور الورق وتلاشٍ طبيعي؛ ألوان باردة رمادية مزرقة مع لمسات دافئة، وعبارة قصيرة بحروف دقيقة على الخارج.",
+    "when": "صور يومية فيها مساحات واسعة من السماء أو البحر أو ضوء النافذة: شخص بوجه جانبي عند البحر، أو درج حجري بجوار جدار زهور، أو ظهيرة قرب النافذة.",
+    "tagline": "يحوّل الصورة إلى مساحة لونية مستطيلة صغيرة ذات حواف مهدّبة، تطفو وسط بياض واسع.",
     "look": "في الوسط بقعة لونية صغيرة شبه مستطيلة بحواف متآكلة على نحو طبيعي، كأنها لوحة صغيرة فُركت على الورق، تطفو في فراغ واسع. في داخلها تُمد أولاً أشرطة لونية أفقية متصلة، ثم توضع فوقها أشكال بسيطة عفوية؛ تتداخل الأشرطة وتنمحي بعضها في بعض، مع حبيبات طباشيرية وملمس الورق وظهوره، ويمكن للعنصر أن يلامس حافة البقعة أو يبرز منها قليلاً. تتصدر الألوانَ درجاتُ الأزرق الرمادي والأزرق الضبابي والبنفسجي الفاتح والأخضر الرمادي، مع دفء قليل من البني الوردي أو الأحمر الطوبي أو المشمشي. لا يوضع النص إلا في الفراغ خارج البقعة، بخط خفيف ذي طابع أدبي.",
-    "traits": ["مساحة لونية متآكلة الحواف", "أشرطة أفقية", "باستيل مفروك", "برودة مع لمسة دافئة", "نافذة في الفراغ"],
+    "traits": ["مساحة لونية مهدّبة الحواف", "طبقات لونية أفقية", "فرك جاف بالباستيل", "ألوان باردة ولمسات دافئة", "نافذة صغيرة وسط البياض"],
     "good": [
       "مناظر طبيعية ذات طبقات أفقية: أفق البحر، الحقول، سطح البحيرة، التلال البعيدة، السهول الثلجية",
       "مشاهد تنفصل فيها السماء والماء والأرض بوضوح: شاطئ عند الغروب، درب في مرج، ضفة نهر",
